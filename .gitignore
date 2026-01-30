@@ -1,0 +1,18 @@
+#dependencies
+node_modules/
+jspm_packages/
+
+#env
+.env
+.env.local
+
+#OS metadata
+.DS_Store
+Thumbs.db
+
+#Build Output
+/dist
+/build
+
+log.txt
+*.log
